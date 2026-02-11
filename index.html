@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Tempo</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="container">
+        <div class="card">
+            <div class="top-bar">
+                <h1>Calculadora de Tempo</h1>
+                <button id="themeToggle" class="theme-btn">🌙</button>
+            </div>
+
+            <div class="input-group">
+                <label for="dateInput">Selecione a data e hora:</label>
+                <input type="datetime-local" id="dateInput" />
+                <button id="startBtn">Calcular</button>
+            </div>
+
+            <div class="result">
+                <div class="time-box">
+                    <span id="days">0</span>
+                    <p>Dias</p>
+                </div>
+                <div class="time-box">
+                    <span id="hours">0</span>
+                    <p>Horas</p>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">0</span>
+                    <p>Minutos</p>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">0</span>
+                    <p>Segundos</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
